@@ -1,0 +1,20 @@
+[package]
+name = "vast-rs"
+version = "0.1.0"
+edition = "2024"
+description = "A Rust implementation of the VAST 4.3 (Video Ad Serving Template) specification"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Minebomber/vast-rs"
+keywords = ["vast", "video", "advertising", "iab", "xml"]
+categories = ["parser-implementations", "encoding"]
+
+[dependencies]
+hard-xml = "1.41"
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2.0"
+url = "2.5"
+chrono = { version = "0.4", features = ["serde"] }
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+quick-xml = "0.38"
